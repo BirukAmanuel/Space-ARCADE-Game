@@ -1,0 +1,62 @@
+# Unity generated files
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# Asset meta data should be tracked, but ignore large or derived files
+*.unitypackage
+*.prefs
+
+# Visual Studio / MonoDevelop generated files
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Rider / JetBrains
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# IntelliJ
+*.iws
+
+# Crash reports
+crash_reports/
+
+# Packed Player
+*.apk
+*.aab
+*.xcodeproj
+
+# Logs
+sysinfo.txt
+
+# Exclude local settings
+UserSettings/
+UserSettings/*
+
+# Ignore node_modules if present for tooling
+node_modules/
+
+# Build artifacts for other tools
+*.class
+*.jar
